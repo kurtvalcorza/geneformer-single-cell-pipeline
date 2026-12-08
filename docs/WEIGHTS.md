@@ -31,5 +31,5 @@ A DIMER profile upload for this model should use `Geneformer-V2-104M/model.safet
 ## DIMER hosting
 
 - Apache-2.0 permits use, modification, redistribution and commercial use subject to preservation of the licence and notices. DIMER may mirror the pinned snapshot in its model store under those terms; the weights are redistributed unmodified.
-- Loader trust boundary: `transformers` 4.57.6 builds the native `BertModel` / `BertForSequenceClassification` classes for this checkpoint. The pipeline passes `trust_remote_code=False` and `local_files_only=True`, so no upstream Python is executed and no file is resolved from the Hub or an HF cache on the snapshot path. The upstream `geneformer` package is not installed or imported.
+- Loader trust boundary: `transformers` 5.20.2 builds the native `BertModel` / `BertForSequenceClassification` classes for this checkpoint. The pipeline passes `trust_remote_code=False` and `local_files_only=True`, so no upstream Python is executed and no file is resolved from the Hub or an HF cache on the snapshot path. The upstream `geneformer` package is not installed or imported.
 - Line endings: `.gitattributes` carries `weights/** -text`, so a Windows checkout cannot rewrite a snapshot file's newlines and break its recorded digest.
